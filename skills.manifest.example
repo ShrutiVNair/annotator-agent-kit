@@ -1,0 +1,8 @@
+# One skill folder name per line, in pipeline order. Lines starting with # are ignored.
+# Copy to skills.manifest and edit to match the folders in your skill source.
+task-contract       # step 2: deterministic checker for a task bundle
+harbor-gates        # step 3: oracle and no-op gates
+rubric-check        # step 4: LLM-judged quality rubric
+harbor-bench        # step 5: repeated agent runs, pass rate and pass@k
+trial-analysis      # step 6: per-rollout verdicts on why each run passed or failed
+harbor-artifacts    # step 7: assemble the artifact folder for submission
