@@ -122,3 +122,7 @@ bash check_token.sh                              # prints the variable name, nev
 
 Other options (`SKILLS_DEST`, `SKILLS_SUBDIR`, `MIN_PYTHON`, `REQUIRED_TOOLS`) are listed at the top
 of `install.sh`. Restart Claude Code after installing.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
